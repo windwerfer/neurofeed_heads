@@ -1,5 +1,7 @@
 # neurofeed_heads
 
+[![Scanned by SonarCloud](https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white)](https://sonarcloud.io/project/overview?id=windwerfer_neurofeed_heads) [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=windwerfer_neurofeed_heads&metric=alert_status)](https://sonarcloud.io/project/overview?id=windwerfer_neurofeed_heads)
+
 Companion to [`windwerfer/neurofeed`](https://github.com/windwerfer/neurofeed): **versioned frozen model packs** (task heads + manifests) for Muse and Crown.
 
 This repo is **not** the training lab ([`neurofeed_train`](https://github.com/windwerfer/neurofeed_train)). It ships what the app loads. Related: in-progress [`feedback_gym`](https://github.com/windwerfer/neurofeed/tree/main/feedback_gym).
@@ -52,3 +54,13 @@ App loads a **release tag** (e.g. `packs/cbramod-spur-a@v0.1.0`), verifies head 
 ## Contributing
 
 All changes via **PR** (no direct pushes to the default branch).
+
+## Security
+
+[SonarQube Cloud](https://sonarcloud.io/project/overview?id=windwerfer_neurofeed_heads) automatic analysis runs on `main` and reports code quality, bugs, vulnerabilities, and security hotspots. It is on the free plan, so only the `main` branch is analyzed (not other branches or pull requests).
+
+SonarQube Cloud is set up for this repo but has not completed a first analysis yet, so the badges may show no result.
+
+This is static analysis only. It catches some classes of problems and misses others; it is not an audit and not a guarantee that the code is secure.
+
+**Reporting a vulnerability:** please do not open a public issue. Email [windwerfer@gmail.com](mailto:windwerfer@gmail.com) with a description and, if you can, steps to reproduce. If GitHub's private vulnerability reporting is enabled for this repo, you can also use **Report a vulnerability** on the repo's **Security** tab.
